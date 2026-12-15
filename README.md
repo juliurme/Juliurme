@@ -4,7 +4,7 @@
 ---
 
 ### About
-I am **Abd el mounaim bouagal** (known in the tech community as **Joler**), a systems programmer and technical founder specializing in high-performance **Rust** development, real-time 3D rendering engines, and AI-driven automation. 
+I am **Abd el mounaim bouagal** (known in the tech community as **Juliur**), a systems programmer and technical founder specializing in high-performance **Rust** development, real-time 3D rendering engines, and AI-driven automation. 
 
 As the Founder and CEO of **[GritRender Corp](https://gritrender.com)**, I lead a technology holding company engineering the next generation of creative infrastructure across three core divisions:
 
